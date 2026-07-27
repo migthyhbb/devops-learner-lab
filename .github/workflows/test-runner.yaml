@@ -34,7 +34,7 @@ jobs:
  aws sts get-caller-identity
  echo "AWS Region: ${AWS_REGION:-us-west-2}"
  echo "AWS CLI is configured correctly!"
- echo "=============================
+ echo "============================="
  - name: Verify Git
  run: |
  echo "=== Git Verification ==="
